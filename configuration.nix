@@ -100,10 +100,10 @@
      vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
      wget
     #devoloper
-     vscode
+    #vscode
      git
      jdk
-     python3
+     (python3.withPackages (ps: [ ps.debugpy ]))
      php
    
     #DE
@@ -125,19 +125,23 @@
      neovim     # editor de texto de termina
 
      #neovim e ferramentas de apoio
-     gcc                   # compilador de C (Treesitter e seus programas em C)
+     gcc                   # compilador de C e C++
+     gdb                   # debugger para C e C++
+     cmake                 # sistema de build para projetos C/C++ maiores
      gnumake               # ferramenta make, usada por plugins e projetos em C
      ripgrep               # busca texto dentro dos arquivos (grep rápido)
+     fzf                   # busca fuzzy: filtra listas digitando pedaços
+     tree-sitter           # compila os parsers de sintaxe (cores do código)
+     nodejs                # alguns plugins e LSPs precisam dele
      unzip                 # descompacta arquivos que alguns plugins precisam
      wl-clipboard          # copiar/colar entre o Neovim e o sistema (Wayland)
      basedpyright          # LSP do Python (autocomplete, erros, documentação)
      ruff                  # linter e formatador de Python
-     clang-tools           # clangd (LSP do C) e clang-format (formatador de C)
+     clang-tools           # clangd (LSP de C/C++) e clang-format (formatador)
      nil                   # LSP do Nix (ajuda ao editar o configuration.nix)
      nixfmt                # formatador de código Nix
      lua-language-server   # LSP de Lua (para editar o init.lua sem erros falsos)
-     stylua                # formatador de Lua
-
+     stylua  
    ];
 
  #steam for games  
@@ -159,9 +163,6 @@
   services.ollama = {
     enable = true;
    };
-
- #alpaca AI
-  #flatpak install flathub com.jeffser.Alpaca
 
  #limpeza automatica (dia 1 e 15, as 3h)
   nix.gc = {
