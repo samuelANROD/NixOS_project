@@ -100,7 +100,6 @@
      vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
      wget
     #devoloper
-    #vscode
      git
      jdk
      (python3.withPackages (ps: [ ps.debugpy ]))
