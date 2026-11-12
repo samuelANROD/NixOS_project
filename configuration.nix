@@ -104,7 +104,10 @@
      jdk
      (python3.withPackages (ps: [ ps.debugpy ]))
      php
-   
+     jetbrains.clion       # IDE de C e C++
+     #Pycharm via flatpak
+     #intellJ via flatpak
+
     #DE
      libsForQt5.qtstyleplugin-kvantum
      qt6Packages.qtstyleplugin-kvantum
