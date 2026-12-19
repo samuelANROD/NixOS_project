@@ -102,12 +102,14 @@
     #devoloper
      git
      jdk
-     (python3.withPackages (ps: [
-  ps.debugpy
-  ps.numpy
-  ps.matplotlib
-  ps.pyside6
-]))
+     #python e suas bibliotecas:
+     (python3.withPackages (ps: [ ps.debugpy
+                                  ps.numpy
+                                  ps.matplotlib
+                                  ps.pyside6
+                                  ps.scipy
+                                  ps.astropy
+                                  ]))
      #php
      vscodium #opensource_vscode
      #Pycharm via flatpak
