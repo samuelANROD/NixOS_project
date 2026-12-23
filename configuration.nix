@@ -112,7 +112,11 @@
                                   ]))
      #php
      vscodium #opensource_vscode
-     #Pycharm via flatpak
+     #julia
+     julia
+     #fortran
+     gfortran
+     fortls
 
     #DE
      libsForQt5.qtstyleplugin-kvantum
