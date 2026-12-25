@@ -28,3 +28,16 @@
 
 - atualmente usando tema padrão (escuro) 
  
+--
+
+# comandos 
+- ctrl + shift + p : mostra comandos
+- ctrl + k : abrir folder
+- ctrl + r : abrir mais recente
+- ctrl + o : abrir file
+- ctrl + b : abrir aba lateral 
+- ctrl + j : abrir terminal
+- ctrl + alt + b: side bar secundaria
+- ctrl + shift + e : explorer
+- ctrl + shift + f : search
+- ctrl + shift + x : extenções
