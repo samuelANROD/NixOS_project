@@ -22,6 +22,14 @@
 # fortran
 - modern fortran
 
+# Java
+- extension pack for java
+- Language Support for Java.
+- Debugger for Java.
+- Test Runner for Java.
+- Maven for Java.
+- Project Manager for Java.
+
 --
  
 # tema
