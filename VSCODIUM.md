@@ -34,7 +34,7 @@
  
 # tema
 
-- atualmente usando tema padrão (escuro) 
+- monokai ou gruvbox(light) 
  
 --
 
